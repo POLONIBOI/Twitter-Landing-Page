@@ -1,0 +1,1193 @@
+/* ===== CSS VARIABLES & RESET ===== */
+:root {
+    --twitter-blue: #1d9bf0;
+    --twitter-blue-hover: #1a8cd8;
+    --black: #0f1419;
+    --dark-gray: #536471;
+    --light-gray: #eff3f4;
+    --border-color: #eff3f4;
+    --hover-bg: rgba(15, 20, 25, 0.1);
+    --white: #ffffff;
+    --like-red: #f91880;
+    --retweet-green: #00ba7c;
+    --font-stack: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 15px;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--font-stack);
+    color: var(--black);
+    background-color: var(--white);
+    line-height: 1.3125;
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    border: none;
+    background: none;
+    cursor: pointer;
+    font-family: var(--font-stack);
+}
+
+input, textarea {
+    font-family: var(--font-stack);
+    border: none;
+    outline: none;
+}
+
+textarea {
+    resize: none;
+}
+
+/* ===== LOGIN PAGE ===== */
+.login-body {
+    background-color: var(--white);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.login-container {
+    width: 100%;
+    max-width: 600px;
+    padding: 20px;
+}
+
+.login-card {
+    background: var(--white);
+    border-radius: 16px;
+    padding: 32px;
+    width: 100%;
+    max-width: 440px;
+    margin: 0 auto;
+}
+
+.login-logo {
+    margin-bottom: 28px;
+}
+
+.login-logo svg {
+    display: block;
+}
+
+.login-title {
+    font-size: 31px;
+    font-weight: 700;
+    margin-bottom: 28px;
+    letter-spacing: -0.5px;
+}
+
+.login-oauth-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    width: 100%;
+    padding: 10px 20px;
+    border: 1px solid #dadce0;
+    border-radius: 9999px;
+    font-size: 15px;
+    font-weight: 500;
+    color: var(--black);
+    background: var(--white);
+    margin-bottom: 12px;
+    transition: background-color 0.2s;
+}
+
+.login-oauth-btn:hover {
+    background-color: #f6f9fe;
+}
+
+.login-divider {
+    display: flex;
+    align-items: center;
+    margin: 16px 0;
+}
+
+.login-divider::before,
+.login-divider::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background-color: var(--border-color);
+}
+
+.login-divider span {
+    padding: 0 16px;
+    color: var(--black);
+    font-size: 15px;
+}
+
+.login-form {
+    margin-top: 16px;
+}
+
+.login-input-group {
+    position: relative;
+    margin-bottom: 20px;
+}
+
+.login-input {
+    width: 100%;
+    padding: 24px 12px 8px;
+    border: 1px solid #cfd9de;
+    border-radius: 4px;
+    font-size: 17px;
+    color: var(--black);
+    background: transparent;
+    transition: border-color 0.2s;
+}
+
+.login-input:focus {
+    border-color: var(--twitter-blue);
+    border-width: 2px;
+    padding: 23px 11px 7px;
+}
+
+.login-label {
+    position: absolute;
+    top: 50%;
+    left: 12px;
+    transform: translateY(-50%);
+    color: var(--dark-gray);
+    font-size: 17px;
+    pointer-events: none;
+    transition: all 0.15s ease;
+}
+
+.login-input:focus ~ .login-label,
+.login-input:not(:placeholder-shown) ~ .login-label {
+    top: 12px;
+    font-size: 13px;
+    color: var(--twitter-blue);
+}
+
+.login-btn {
+    width: 100%;
+    padding: 14px;
+    background-color: var(--black);
+    color: var(--white);
+    border-radius: 9999px;
+    font-size: 17px;
+    font-weight: 700;
+    margin-top: 8px;
+    transition: opacity 0.2s;
+}
+
+.login-btn:hover {
+    opacity: 0.85;
+}
+
+.login-forgot-btn {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #dadce0;
+    border-radius: 9999px;
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--black);
+    margin-top: 16px;
+    transition: background-color 0.2s;
+}
+
+.login-forgot-btn:hover {
+    background-color: var(--light-gray);
+}
+
+.login-signup {
+    margin-top: 40px;
+    font-size: 15px;
+    color: var(--dark-gray);
+}
+
+.login-signup a {
+    color: var(--twitter-blue);
+}
+
+.login-signup a:hover {
+    text-decoration: underline;
+}
+
+/* ===== MAIN APP LAYOUT ===== */
+.app-container {
+    display: grid;
+    grid-template-columns: 275px 600px 350px;
+    gap: 0;
+    max-width: 1265px;
+    margin: 0 auto;
+    min-height: 100vh;
+}
+
+/* ===== LEFT SIDEBAR ===== */
+.sidebar {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    border-right: 1px solid var(--border-color);
+    padding: 0 12px;
+    overflow-y: auto;
+}
+
+.sidebar-inner {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    padding: 4px 0;
+}
+
+.sidebar-logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 50px;
+    height: 50px;
+    border-radius: 9999px;
+    margin: 2px 0;
+    transition: background-color 0.2s;
+}
+
+.sidebar-logo:hover {
+    background-color: var(--hover-bg);
+}
+
+/* Navigation */
+.sidebar-nav {
+    margin-top: 4px;
+}
+
+.nav-item {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 12px;
+    border-radius: 9999px;
+    font-size: 20px;
+    transition: background-color 0.2s;
+    margin-bottom: 2px;
+    width: fit-content;
+}
+
+.nav-item:hover {
+    background-color: var(--hover-bg);
+}
+
+.nav-item.active {
+    font-weight: 700;
+}
+
+.nav-label {
+    margin-right: 16px;
+}
+
+/* Post Button */
+.sidebar-post-btn {
+    background-color: var(--twitter-blue);
+    color: var(--white);
+    border-radius: 9999px;
+    padding: 16px;
+    font-size: 17px;
+    font-weight: 700;
+    width: 90%;
+    margin-top: 16px;
+    transition: background-color 0.2s;
+}
+
+.sidebar-post-btn:hover {
+    background-color: var(--twitter-blue-hover);
+}
+
+.post-btn-icon {
+    display: none;
+}
+
+/* Profile Summary */
+.sidebar-profile {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px;
+    border-radius: 9999px;
+    margin-top: auto;
+    margin-bottom: 12px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.sidebar-profile:hover {
+    background-color: var(--hover-bg);
+}
+
+.sidebar-profile-info {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-width: 0;
+}
+
+.profile-name {
+    font-weight: 700;
+    font-size: 15px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.profile-handle {
+    color: var(--dark-gray);
+    font-size: 15px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.sidebar-profile-more {
+    margin-left: auto;
+}
+
+/* Avatar Placeholder */
+.avatar-placeholder {
+    width: 40px;
+    height: 40px;
+    border-radius: 9999px;
+    background-color: var(--light-gray);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.avatar-placeholder.small {
+    width: 32px;
+    height: 32px;
+}
+
+/* ===== MAIN FEED ===== */
+.feed {
+    border-right: 1px solid var(--border-color);
+    min-height: 100vh;
+}
+
+.feed-header {
+    position: sticky;
+    top: 0;
+    background-color: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border-color);
+    z-index: 10;
+}
+
+.feed-header-top {
+    padding: 12px 16px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.feed-header-top h2 {
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.mobile-menu-btn {
+    display: none;
+}
+
+/* Tabs */
+.feed-tabs {
+    display: flex;
+}
+
+.feed-tab {
+    flex: 1;
+    padding: 16px 0;
+    font-size: 15px;
+    font-weight: 500;
+    color: var(--dark-gray);
+    text-align: center;
+    transition: background-color 0.2s;
+    position: relative;
+}
+
+.feed-tab:hover {
+    background-color: var(--hover-bg);
+}
+
+.feed-tab.active {
+    font-weight: 700;
+    color: var(--black);
+}
+
+.feed-tab.active::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 56px;
+    height: 4px;
+    background-color: var(--twitter-blue);
+    border-radius: 2px;
+}
+
+/* Compose Tweet */
+.compose-tweet {
+    display: flex;
+    padding: 12px 16px;
+    border-bottom: 1px solid var(--border-color);
+    gap: 12px;
+}
+
+.compose-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.compose-input {
+    width: 100%;
+    font-size: 20px;
+    padding: 12px 0;
+    color: var(--black);
+    min-height: 52px;
+    overflow: hidden;
+}
+
+.compose-input::placeholder {
+    color: var(--dark-gray);
+}
+
+.compose-actions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-top: 1px solid var(--border-color);
+    padding-top: 12px;
+    margin-top: 12px;
+}
+
+.compose-icons {
+    display: flex;
+    gap: 4px;
+}
+
+.compose-icon-btn {
+    width: 34px;
+    height: 34px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 9999px;
+    transition: background-color 0.2s;
+}
+
+.compose-icon-btn:hover {
+    background-color: rgba(29, 155, 240, 0.1);
+}
+
+.compose-post-btn {
+    background-color: var(--twitter-blue);
+    color: var(--white);
+    border-radius: 9999px;
+    padding: 8px 20px;
+    font-size: 15px;
+    font-weight: 700;
+    transition: opacity 0.2s;
+}
+
+.compose-post-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.compose-post-btn:not(:disabled):hover {
+    background-color: var(--twitter-blue-hover);
+}
+
+/* ===== TWEETS ===== */
+.tweet {
+    display: flex;
+    gap: 12px;
+    padding: 12px 16px;
+    border-bottom: 1px solid var(--border-color);
+    transition: background-color 0.2s;
+    cursor: pointer;
+}
+
+.tweet:hover {
+    background-color: rgba(0, 0, 0, 0.03);
+}
+
+.tweet-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.tweet-header {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    flex-wrap: wrap;
+}
+
+.tweet-name {
+    font-weight: 700;
+    font-size: 15px;
+    white-space: nowrap;
+}
+
+.verified-badge {
+    flex-shrink: 0;
+}
+
+.tweet-handle,
+.tweet-dot,
+.tweet-time {
+    color: var(--dark-gray);
+    font-size: 15px;
+    white-space: nowrap;
+}
+
+.tweet-text {
+    margin-top: 4px;
+    font-size: 15px;
+    line-height: 1.4;
+    word-wrap: break-word;
+}
+
+/* Tweet Image Placeholder */
+.tweet-image {
+    margin-top: 12px;
+}
+
+.tweet-image-placeholder {
+    width: 100%;
+    height: 200px;
+    border-radius: 16px;
+    background-color: var(--light-gray);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    color: var(--dark-gray);
+    font-size: 14px;
+    overflow: hidden;
+}
+
+/* Tweet Actions */
+.tweet-actions {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 12px;
+    max-width: 425px;
+}
+
+.tweet-action {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    padding: 4px 8px;
+    border-radius: 9999px;
+    color: var(--dark-gray);
+    font-size: 13px;
+    transition: all 0.2s;
+}
+
+.tweet-action:hover {
+    color: var(--twitter-blue);
+}
+
+.tweet-action:hover svg {
+    color: var(--twitter-blue);
+}
+
+.reply-btn:hover {
+    color: var(--twitter-blue);
+    background-color: rgba(29, 155, 240, 0.1);
+}
+
+.retweet-btn:hover {
+    color: var(--retweet-green);
+    background-color: rgba(0, 186, 124, 0.1);
+}
+
+.retweet-btn:hover svg {
+    color: var(--retweet-green);
+}
+
+.retweet-btn.active {
+    color: var(--retweet-green);
+}
+
+.retweet-btn.active svg {
+    fill: var(--retweet-green);
+}
+
+.like-btn:hover {
+    color: var(--like-red);
+    background-color: rgba(249, 24, 128, 0.1);
+}
+
+.like-btn:hover svg {
+    color: var(--like-red);
+}
+
+.like-btn.active {
+    color: var(--like-red);
+}
+
+.like-btn.active svg {
+    fill: var(--like-red);
+}
+
+.views-btn:hover {
+    color: var(--twitter-blue);
+    background-color: rgba(29, 155, 240, 0.1);
+}
+
+.share-btn:hover {
+    color: var(--twitter-blue);
+    background-color: rgba(29, 155, 240, 0.1);
+}
+
+.action-count {
+    font-size: 13px;
+}
+
+/* ===== RIGHT SIDEBAR ===== */
+.right-sidebar {
+    padding: 0 24px;
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    overflow-y: auto;
+}
+
+/* Search */
+.search-container {
+    position: sticky;
+    top: 0;
+    background-color: var(--white);
+    padding: 12px 0;
+    z-index: 10;
+}
+
+.search-container {
+    position: relative;
+}
+
+.search-icon {
+    position: absolute;
+    top: 50%;
+    left: 16px;
+    transform: translateY(-50%);
+}
+
+.search-input {
+    width: 100%;
+    padding: 12px 16px 12px 48px;
+    background-color: var(--light-gray);
+    border-radius: 9999px;
+    font-size: 15px;
+    color: var(--black);
+    transition: all 0.2s;
+}
+
+.search-input:focus {
+    background-color: var(--white);
+    box-shadow: 0 0 0 1px var(--twitter-blue);
+}
+
+.search-input::placeholder {
+    color: var(--dark-gray);
+}
+
+/* Sections */
+.trends-section,
+.follow-section {
+    background-color: #f7f9f9;
+    border-radius: 16px;
+    margin-top: 16px;
+    overflow: hidden;
+}
+
+.section-title {
+    font-size: 20px;
+    font-weight: 800;
+    padding: 12px 16px;
+}
+
+/* Trends */
+.trend-item {
+    display: flex;
+    flex-direction: column;
+    padding: 12px 16px;
+    transition: background-color 0.2s;
+    cursor: pointer;
+}
+
+.trend-item:hover {
+    background-color: rgba(0, 0, 0, 0.03);
+}
+
+.trend-category {
+    font-size: 13px;
+    color: var(--dark-gray);
+}
+
+.trend-name {
+    font-size: 15px;
+    font-weight: 700;
+    margin-top: 2px;
+}
+
+.trend-posts {
+    font-size: 13px;
+    color: var(--dark-gray);
+    margin-top: 2px;
+}
+
+/* Who to follow */
+.follow-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 16px;
+    transition: background-color 0.2s;
+    cursor: pointer;
+}
+
+.follow-item:hover {
+    background-color: rgba(0, 0, 0, 0.03);
+}
+
+.follow-info {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-width: 0;
+}
+
+.follow-name {
+    font-size: 15px;
+    font-weight: 700;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.follow-handle {
+    font-size: 15px;
+    color: var(--dark-gray);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.follow-btn {
+    background-color: var(--black);
+    color: var(--white);
+    border-radius: 9999px;
+    padding: 8px 16px;
+    font-size: 14px;
+    font-weight: 700;
+    transition: opacity 0.2s;
+    white-space: nowrap;
+}
+
+.follow-btn:hover {
+    opacity: 0.85;
+}
+
+/* Show more */
+.show-more {
+    display: block;
+    padding: 16px;
+    color: var(--twitter-blue);
+    font-size: 15px;
+    transition: background-color 0.2s;
+}
+
+.show-more:hover {
+    background-color: rgba(0, 0, 0, 0.03);
+}
+
+/* Footer */
+.right-footer {
+    padding: 16px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 12px;
+}
+
+.right-footer a,
+.right-footer span {
+    font-size: 13px;
+    color: var(--dark-gray);
+}
+
+.right-footer a:hover {
+    text-decoration: underline;
+}
+
+/* ===== TWEET MODAL ===== */
+.modal-overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.4);
+    z-index: 1000;
+    align-items: flex-start;
+    justify-content: center;
+    padding-top: 5vh;
+    animation: fadeIn 0.2s ease;
+}
+
+.modal-overlay.active {
+    display: flex;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes slideDown {
+    from { transform: translateY(-20px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+.modal-content {
+    background-color: var(--white);
+    border-radius: 16px;
+    width: 100%;
+    max-width: 600px;
+    max-height: 90vh;
+    overflow-y: auto;
+    animation: slideDown 0.2s ease;
+}
+
+.modal-header {
+    display: flex;
+    align-items: center;
+    padding: 8px 16px;
+}
+
+.modal-close-btn {
+    width: 34px;
+    height: 34px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 9999px;
+    transition: background-color 0.2s;
+}
+
+.modal-close-btn:hover {
+    background-color: var(--hover-bg);
+}
+
+.modal-body {
+    display: flex;
+    padding: 0 16px 12px;
+    gap: 12px;
+}
+
+.modal-compose {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.modal-textarea {
+    width: 100%;
+    font-size: 20px;
+    padding: 12px 0;
+    color: var(--black);
+    min-height: 120px;
+}
+
+.modal-textarea::placeholder {
+    color: var(--dark-gray);
+}
+
+.modal-compose-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-top: 1px solid var(--border-color);
+    padding-top: 12px;
+    margin-top: 12px;
+}
+
+.modal-right {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+/* Character counter */
+.char-counter {
+    display: flex;
+    align-items: center;
+}
+
+.char-counter-svg {
+    transform: rotate(0deg);
+}
+
+/* ===== MOBILE BOTTOM NAV ===== */
+.mobile-bottom-nav {
+    display: none;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background-color: var(--white);
+    border-top: 1px solid var(--border-color);
+    z-index: 100;
+    justify-content: space-around;
+    padding: 8px 0;
+}
+
+.mobile-nav-item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 8px 24px;
+    border-radius: 9999px;
+    color: var(--black);
+    transition: background-color 0.2s;
+}
+
+.mobile-nav-item:hover {
+    background-color: var(--hover-bg);
+}
+
+.mobile-nav-item.active svg {
+    fill: var(--black);
+}
+
+/* Mobile FAB */
+.mobile-fab {
+    display: none;
+    position: fixed;
+    bottom: 76px;
+    right: 20px;
+    width: 56px;
+    height: 56px;
+    background-color: var(--twitter-blue);
+    border-radius: 9999px;
+    align-items: center;
+    justify-content: center;
+    z-index: 100;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+    transition: background-color 0.2s;
+}
+
+.mobile-fab:hover {
+    background-color: var(--twitter-blue-hover);
+}
+
+/* Sidebar overlay (mobile) */
+.sidebar-overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.4);
+    z-index: 998;
+}
+
+.sidebar-overlay.active {
+    display: block;
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+
+/* Tablet: 1024px and below - collapse sidebar to icons */
+@media (max-width: 1280px) {
+    .app-container {
+        grid-template-columns: 275px 1fr 350px;
+    }
+}
+
+@media (max-width: 1080px) {
+    .app-container {
+        grid-template-columns: 88px 1fr 350px;
+    }
+
+    .nav-label {
+        display: none;
+    }
+
+    .nav-item {
+        justify-content: center;
+        width: 50px;
+        height: 50px;
+        padding: 0;
+    }
+
+    .sidebar-inner {
+        align-items: center;
+    }
+
+    .sidebar-post-btn {
+        width: 50px;
+        height: 50px;
+        padding: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .post-btn-text {
+        display: none;
+    }
+
+    .post-btn-icon {
+        display: flex;
+    }
+
+    .sidebar-profile-info,
+    .sidebar-profile-more {
+        display: none;
+    }
+
+    .sidebar-profile {
+        width: 50px;
+        padding: 8px;
+        justify-content: center;
+    }
+}
+
+/* Hide right sidebar */
+@media (max-width: 1000px) {
+    .app-container {
+        grid-template-columns: 88px 1fr;
+    }
+
+    .right-sidebar {
+        display: none;
+    }
+}
+
+/* Mobile: below 500px */
+@media (max-width: 500px) {
+    .app-container {
+        grid-template-columns: 1fr;
+    }
+
+    .sidebar {
+        position: fixed;
+        left: -280px;
+        top: 0;
+        width: 280px;
+        background-color: var(--white);
+        z-index: 999;
+        transition: left 0.3s ease;
+        border-right: none;
+        box-shadow: 2px 0 8px rgba(0, 0, 0, 0.1);
+    }
+
+    .sidebar.open {
+        left: 0;
+    }
+
+    .sidebar.open .nav-label {
+        display: inline;
+    }
+
+    .sidebar.open .nav-item {
+        width: auto;
+        padding: 12px;
+        justify-content: flex-start;
+    }
+
+    .sidebar.open .sidebar-post-btn {
+        width: 90%;
+        height: auto;
+        padding: 16px;
+    }
+
+    .sidebar.open .post-btn-text {
+        display: inline;
+    }
+
+    .sidebar.open .post-btn-icon {
+        display: none;
+    }
+
+    .sidebar.open .sidebar-profile-info,
+    .sidebar.open .sidebar-profile-more {
+        display: flex;
+    }
+
+    .sidebar.open .sidebar-profile {
+        width: auto;
+        padding: 12px;
+    }
+
+    .mobile-menu-btn {
+        display: block;
+    }
+
+    .mobile-bottom-nav {
+        display: flex;
+    }
+
+    .mobile-fab {
+        display: flex;
+    }
+
+    .feed {
+        border-right: none;
+        padding-bottom: 60px;
+    }
+
+    .compose-tweet {
+        display: none;
+    }
+
+    .sidebar-post-btn {
+        display: none;
+    }
+
+    .feed-header-top h2 {
+        flex: 1;
+        text-align: center;
+    }
+
+    .modal-content {
+        max-width: 100%;
+        border-radius: 0;
+        min-height: 100vh;
+    }
+
+    .modal-overlay {
+        padding-top: 0;
+    }
+}

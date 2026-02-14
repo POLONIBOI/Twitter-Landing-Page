@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home / X</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- ===== LEFT SIDEBAR ===== -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-inner">
+                <!-- X Logo -->
+                <a href="index.html" class="sidebar-logo">
+                    <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor">
+                        <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                    </svg>
+                </a>
+
+                <!-- Navigation -->
+                <nav class="sidebar-nav">
+                    <a href="index.html" class="nav-item active">
+                        <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M21.591 7.146L12.52 1.157c-.316-.21-.724-.21-1.04 0l-9.071 5.99c-.26.173-.409.456-.409.757v13.183c0 .502.418.913.929.913h6.638c.511 0 .929-.41.929-.913v-7.075h3.008v7.075c0 .502.418.913.929.913h6.638c.511 0 .929-.41.929-.913V7.904c0-.301-.158-.584-.409-.758z"/></svg>
+                        <span class="nav-label">Home</span>
+                    </a>
+                    <a href="#" class="nav-item">
+                        <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M10.25 3.75c-3.59 0-6.5 2.91-6.5 6.5s2.91 6.5 6.5 6.5c1.795 0 3.419-.726 4.596-1.904 1.178-1.177 1.904-2.801 1.904-4.596 0-3.59-2.91-6.5-6.5-6.5zm-8.5 6.5c0-4.694 3.806-8.5 8.5-8.5s8.5 3.806 8.5 8.5c0 1.986-.682 3.815-1.824 5.262l4.781 4.781-1.414 1.414-4.781-4.781c-1.447 1.142-3.276 1.824-5.262 1.824-4.694 0-8.5-3.806-8.5-8.5z"/></svg>
+                        <span class="nav-label">Explore</span>
+                    </a>
+                    <a href="#" class="nav-item">
+                        <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M11.996 2c-4.062 0-7.49 3.021-7.999 7.051L2.866 18H7.1c.463 2.282 2.481 4 4.9 4s4.437-1.718 4.9-4h4.236l-1.143-8.958C19.48 5.017 16.054 2 11.996 2zM9.171 18h5.658c-.412 1.165-1.523 2-2.829 2s-2.417-.835-2.829-2zM12 4c3.019 0 5.577 2.25 5.986 5.234L18.866 16H5.134l.88-6.766C6.423 6.25 8.981 4 12 4z"/></svg>
+                        <span class="nav-label">Notifications</span>
+                    </a>
+                    <a href="#" class="nav-item">
+                        <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M1.998 5.5c0-1.381 1.119-2.5 2.5-2.5h15c1.381 0 2.5 1.119 2.5 2.5v13c0 1.381-1.119 2.5-2.5 2.5h-15c-1.381 0-2.5-1.119-2.5-2.5v-13zm2.5-.5c-.276 0-.5.224-.5.5v2.764l8 3.638 8-3.636V5.5c0-.276-.224-.5-.5-.5h-15zm15.5 5.463l-8 3.636-8-3.638V18.5c0 .276.224.5.5.5h15c.276 0 .5-.224.5-.5v-8.037z"/></svg>
+                        <span class="nav-label">Messages</span>
+                    </a>
+                    <a href="#" class="nav-item">
+                        <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M4 4.5C4 3.12 5.119 2 6.5 2h11C18.881 2 20 3.12 20 4.5v18.44l-8-5.71-8 5.71V4.5zM6.5 4c-.276 0-.5.22-.5.5v14.56l6-4.29 6 4.29V4.5c0-.28-.224-.5-.5-.5h-11z"/></svg>
+                        <span class="nav-label">Bookmarks</span>
+                    </a>
+                    <a href="#" class="nav-item">
+                        <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M3 4.5C3 3.12 4.12 2 5.5 2h13C19.88 2 21 3.12 21 4.5v15c0 1.38-1.12 2.5-2.5 2.5h-13C4.12 22 3 20.88 3 19.5v-15zM5.5 4c-.28 0-.5.22-.5.5v15c0 .28.22.5.5.5h13c.28 0 .5-.22.5-.5v-15c0-.28-.22-.5-.5-.5h-13zM16 10H8V8h8v2zm-8 4h8v-2H8v2z"/></svg>
+                        <span class="nav-label">Lists</span>
+                    </a>
+                    <a href="#" class="nav-item">
+                        <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M5.651 19h12.698c-.337-1.8-1.023-3.21-1.945-4.19C15.318 13.65 13.838 13 12 13s-3.317.65-4.404 1.81c-.922.98-1.608 2.39-1.945 4.19zm.486-5.56C7.627 11.85 9.648 11 12 11s4.373.85 5.863 2.44c1.477 1.58 2.366 3.8 2.632 6.46l.11 1.1H3.395l.11-1.1c.266-2.66 1.155-4.88 2.632-6.46zM12 4c-1.105 0-2 .9-2 2s.895 2 2 2 2-.9 2-2-.895-2-2-2zM8 6c0-2.21 1.791-4 4-4s4 1.79 4 4-1.791 4-4 4-4-1.79-4-4z"/></svg>
+                        <span class="nav-label">Profile</span>
+                    </a>
+                    <a href="#" class="nav-item">
+                        <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M3.75 12c0-4.56 3.69-8.25 8.25-8.25s8.25 3.69 8.25 8.25-3.69 8.25-8.25 8.25S3.75 16.56 3.75 12zM12 1.75C6.34 1.75 1.75 6.34 1.75 12S6.34 22.25 12 22.25 22.25 17.66 22.25 12 17.66 1.75 12 1.75zM11 6h2v6h-2V6zm0 8h2v2h-2v-2z"/></svg>
+                        <span class="nav-label">More</span>
+                    </a>
+                </nav>
+
+                <!-- Post Button -->
+                <button class="sidebar-post-btn" id="sidebarPostBtn">
+                    <span class="post-btn-text">Post</span>
+                    <span class="post-btn-icon">
+                        <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M23 3c-6.62-.1-10.38 2.421-13.05 6.03C7.29 12.61 6 17.331 6 22h2c0-1.007.07-2.012.19-3H12c4.1 0 7.48-3.082 7.94-7.054C22.79 10.147 23.17 6.359 23 3zm-7 8h-1.5v2H16c-.63 2.06-2.35 3.57-4.48 3.93-.28-1.467-.49-2.633-.49-2.633S11 14 11 13s-1-2.5-1-2.5L14 7l2-1 1-1c-.25 2.5-1 5-1 5z"/></svg>
+                    </span>
+                </button>
+
+                <!-- Profile Summary -->
+                <div class="sidebar-profile" id="sidebarProfile">
+                    <div class="sidebar-profile-avatar">
+                        <div class="avatar-placeholder">
+                            <svg viewBox="0 0 24 24" width="20" height="20" fill="#536471"><path d="M5.651 19h12.698c-.337-1.8-1.023-3.21-1.945-4.19C15.318 13.65 13.838 13 12 13s-3.317.65-4.404 1.81c-.922.98-1.608 2.39-1.945 4.19zm.486-5.56C7.627 11.85 9.648 11 12 11s4.373.85 5.863 2.44c1.477 1.58 2.366 3.8 2.632 6.46l.11 1.1H3.395l.11-1.1c.266-2.66 1.155-4.88 2.632-6.46zM12 4c-1.105 0-2 .9-2 2s.895 2 2 2 2-.9 2-2-.895-2-2-2zM8 6c0-2.21 1.791-4 4-4s4 1.79 4 4-1.791 4-4 4-4-1.79-4-4z"/></svg>
+                        </div>
+                    </div>
+                    <div class="sidebar-profile-info">
+                        <span class="profile-name" id="profileName">User</span>
+                        <span class="profile-handle" id="profileHandle">@user</span>
+                    </div>
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" class="sidebar-profile-more"><path d="M3 12c0-1.1.9-2 2-2s2 .9 2 2-.9 2-2 2-2-.9-2-2zm9 2c1.1 0 2-.9 2-2s-.9-2-2-2-2 .9-2 2 .9 2 2 2zm7 0c1.1 0 2-.9 2-2s-.9-2-2-2-2 .9-2 2 .9 2 2 2z"/></svg>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Mobile Overlay -->
+        <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+        <!-- ===== MAIN FEED ===== -->
+        <main class="feed">
+            <!-- Header -->
+            <div class="feed-header">
+                <div class="feed-header-top">
+                    <button class="mobile-menu-btn" id="mobileMenuBtn">
+                        <div class="avatar-placeholder small">
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="#536471"><path d="M5.651 19h12.698c-.337-1.8-1.023-3.21-1.945-4.19C15.318 13.65 13.838 13 12 13s-3.317.65-4.404 1.81c-.922.98-1.608 2.39-1.945 4.19zm.486-5.56C7.627 11.85 9.648 11 12 11s4.373.85 5.863 2.44c1.477 1.58 2.366 3.8 2.632 6.46l.11 1.1H3.395l.11-1.1c.266-2.66 1.155-4.88 2.632-6.46zM12 4c-1.105 0-2 .9-2 2s.895 2 2 2 2-.9 2-2-.895-2-2-2zM8 6c0-2.21 1.791-4 4-4s4 1.79 4 4-1.791 4-4 4-4-1.79-4-4z"/></svg>
+                        </div>
+                    </button>
+                    <h2>Home</h2>
+                </div>
+                <div class="feed-tabs">
+                    <button class="feed-tab active" data-tab="for-you">For you</button>
+                    <button class="feed-tab" data-tab="following">Following</button>
+                </div>
+            </div>
+
+            <!-- Compose Tweet -->
+            <div class="compose-tweet" id="composeInline">
+                <div class="compose-avatar">
+                    <div class="avatar-placeholder">
+                        <svg viewBox="0 0 24 24" width="20" height="20" fill="#536471"><path d="M5.651 19h12.698c-.337-1.8-1.023-3.21-1.945-4.19C15.318 13.65 13.838 13 12 13s-3.317.65-4.404 1.81c-.922.98-1.608 2.39-1.945 4.19zm.486-5.56C7.627 11.85 9.648 11 12 11s4.373.85 5.863 2.44c1.477 1.58 2.366 3.8 2.632 6.46l.11 1.1H3.395l.11-1.1c.266-2.66 1.155-4.88 2.632-6.46zM12 4c-1.105 0-2 .9-2 2s.895 2 2 2 2-.9 2-2-.895-2-2-2zM8 6c0-2.21 1.791-4 4-4s4 1.79 4 4-1.791 4-4 4-4-1.79-4-4z"/></svg>
+                    </div>
+                </div>
+                <div class="compose-content">
+                    <textarea class="compose-input" id="inlineTweetInput" placeholder="What is happening?!" rows="1"></textarea>
+                    <div class="compose-actions">
+                        <div class="compose-icons">
+                            <button class="compose-icon-btn" title="Media"><svg viewBox="0 0 24 24" width="20" height="20" fill="#1d9bf0"><path d="M3 5.5C3 4.119 4.119 3 5.5 3h13C19.881 3 21 4.119 21 5.5v13c0 1.381-1.119 2.5-2.5 2.5h-13C4.119 21 3 19.881 3 18.5v-13zM5.5 5c-.276 0-.5.224-.5.5v9.086l3.293-3.293c.39-.39 1.024-.39 1.414 0L13 14.586l1.293-1.293c.39-.39 1.024-.39 1.414 0L19 16.586V5.5c0-.276-.224-.5-.5-.5h-13zM19 18.914l-3.293-3.293L14.414 16.914l-3.293-3.293L5 19.707V18.5c0 .276.224.5.5.5h13c.276 0 .5-.224.5-.5v-.586zM9.5 8C8.672 8 8 8.672 8 9.5S8.672 11 9.5 11 11 10.328 11 9.5 10.328 8 9.5 8z"/></svg></button>
+                            <button class="compose-icon-btn" title="GIF"><svg viewBox="0 0 24 24" width="20" height="20" fill="#1d9bf0"><path d="M3 5.5C3 4.119 4.12 3 5.5 3h13C19.88 3 21 4.119 21 5.5v13c0 1.381-1.12 2.5-2.5 2.5h-13C4.12 21 3 19.881 3 18.5v-13zM5.5 5c-.28 0-.5.224-.5.5v13c0 .276.22.5.5.5h13c.28 0 .5-.224.5-.5v-13c0-.276-.22-.5-.5-.5h-13zM18 10.711V9.25h-3.74v5.5h1.44v-1.72h1.88v-1.39h-1.88v-1.93H18zM11.79 9.25h1.44v5.5h-1.44v-5.5zm-3.07 1.39c.63 0 1.04.25 1.04.9h1.44c0-1.52-1.14-2.29-2.48-2.29-1.69 0-2.73 1.17-2.73 2.89 0 1.71 1.04 2.89 2.73 2.89 1.34 0 2.48-.77 2.48-2.29h-1.44c0 .65-.41.9-1.04.9-.88 0-1.29-.68-1.29-1.49 0-.82.41-1.5 1.29-1.5z"/></svg></button>
+                            <button class="compose-icon-btn" title="Emoji"><svg viewBox="0 0 24 24" width="20" height="20" fill="#1d9bf0"><path d="M8 9.5C8 8.119 8.672 7 9.5 7S11 8.119 11 9.5 10.328 12 9.5 12 8 10.881 8 9.5zm6.5 2.5c.828 0 1.5-1.119 1.5-2.5S15.328 7 14.5 7 13 8.119 13 9.5s.672 2.5 1.5 2.5zM12 16c-2.224 0-3.021-2.227-3.051-2.316l-1.897.633c.05.15 1.271 3.684 4.949 3.684s4.898-3.533 4.949-3.684l-1.896-.638c-.033.095-.83 2.322-3.054 2.322zm10.25-4.001c0 5.66-4.59 10.25-10.25 10.25S1.75 17.66 1.75 12 6.34 1.75 12 1.75 22.25 6.34 22.25 12zM20.25 12c0-4.558-3.693-8.25-8.25-8.25S3.75 7.442 3.75 12s3.693 8.25 8.25 8.25 8.25-3.692 8.25-8.25z"/></svg></button>
+                            <button class="compose-icon-btn" title="Schedule"><svg viewBox="0 0 24 24" width="20" height="20" fill="#1d9bf0"><path d="M6 3V2h2v1h6V2h2v1h1.5C18.88 3 20 4.119 20 5.5v13c0 1.381-1.12 2.5-2.5 2.5h-11C5.12 21 4 19.881 4 18.5v-13C4 4.12 5.12 3 6.5 3H6zm0 2h-.5c-.28 0-.5.224-.5.5v13c0 .276.22.5.5.5h11c.28 0 .5-.224.5-.5v-13c0-.276-.22-.5-.5-.5H18v1h-2V5H8v1H6V5zm1 6h2v2H7v-2zm4 0h2v2h-2v-2zm4 0h2v2h-2v-2zm-8 4h2v2H7v-2zm4 0h2v2h-2v-2z"/></svg></button>
+                            <button class="compose-icon-btn" title="Location"><svg viewBox="0 0 24 24" width="20" height="20" fill="#1d9bf0"><path d="M12 7c-1.93 0-3.5 1.57-3.5 3.5S10.07 14 12 14s3.5-1.57 3.5-3.5S13.93 7 12 7zm0 5c-.827 0-1.5-.673-1.5-1.5S11.173 9 12 9s1.5.673 1.5 1.5S12.827 12 12 12zm0-10c-4.687 0-8.5 3.813-8.5 8.5 0 5.967 7.621 11.116 7.945 11.332l.555.37.555-.37c.324-.216 7.945-5.365 7.945-11.332C20.5 5.813 16.687 2 12 2zm0 17.77c-1.665-1.241-6.5-5.196-6.5-9.27C5.5 6.916 8.416 4 12 4s6.5 2.916 6.5 6.5c0 4.073-4.835 8.028-6.5 9.27z"/></svg></button>
+                        </div>
+                        <button class="compose-post-btn" id="inlinePostBtn" disabled>Post</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tweet Feed -->
+            <div class="tweet-feed" id="tweetFeed">
+                <!-- Tweet 1 -->
+                <article class="tweet">
+                    <div class="tweet-avatar">
+                        <div class="avatar-placeholder" style="background-color: #1d9bf0; color: white;">
+                            <span style="font-weight: 700; font-size: 14px;">E</span>
+                        </div>
+                    </div>
+                    <div class="tweet-content">
+                        <div class="tweet-header">
+                            <span class="tweet-name">Elon Musk</span>
+                            <svg viewBox="0 0 22 22" width="18" height="18" fill="#1d9bf0" class="verified-badge"><path d="M20.396 11c-.018-.646-.215-1.275-.57-1.816-.354-.54-.852-.972-1.438-1.246.223-.607.27-1.264.14-1.897-.131-.634-.437-1.218-.882-1.687-.47-.445-1.053-.75-1.687-.882-.633-.13-1.29-.083-1.897.14-.273-.587-.704-1.086-1.245-1.44S11.647 1.62 11 1.604c-.646.017-1.273.213-1.813.568s-.969.855-1.24 1.44c-.608-.223-1.267-.272-1.902-.14-.635.13-1.22.436-1.69.882-.445.47-.749 1.055-.878 1.69-.13.633-.08 1.29.144 1.896-.587.274-1.087.705-1.443 1.245-.356.54-.555 1.17-.574 1.817.02.647.218 1.276.574 1.817.356.54.856.972 1.443 1.245-.224.607-.274 1.263-.144 1.896.13.636.433 1.221.878 1.69.47.446 1.055.752 1.69.883.635.13 1.294.083 1.902-.143.271.586.702 1.084 1.24 1.438.54.354 1.167.551 1.813.568.647-.016 1.276-.213 1.817-.567s.972-.854 1.245-1.44c.604.225 1.261.272 1.893.143.636-.131 1.22-.437 1.69-.884.445-.47.75-1.055.88-1.69.131-.634.084-1.29-.139-1.897.588-.273 1.084-.704 1.438-1.244.354-.543.552-1.171.57-1.818zM9.662 14.85l-3.429-3.428 1.293-1.302 2.072 2.072 4.4-4.794 1.347 1.246z"/></svg>
+                            <span class="tweet-handle">@elonmusk</span>
+                            <span class="tweet-dot">&middot;</span>
+                            <span class="tweet-time">2h</span>
+                        </div>
+                        <div class="tweet-text">The future of AI is incredibly exciting. We're building something that will fundamentally change how humans interact with technology. Stay tuned for major announcements! 🚀</div>
+                        <div class="tweet-actions">
+                            <button class="tweet-action reply-btn"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 2C6.486 2 2 5.589 2 10c0 2.908 1.898 5.516 5 6.934V22l5.34-4.005C17.697 17.852 22 14.32 22 10c0-4.411-4.486-8-10-8zm0 14h-.333L8 18.667V16.57l-.418-.195C4.836 15.126 4 12.658 4 10c0-3.309 3.589-6 8-6s8 2.691 8 6-3.589 6-8 6z"/></svg><span class="action-count">42</span></button>
+                            <button class="tweet-action retweet-btn"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M4.5 3.88l4.432 4.14-1.364 1.46L5.5 7.55V16c0 1.1.896 2 2 2H13v2H7.5c-2.209 0-4-1.79-4-4V7.55L1.432 9.48.068 8.02 4.5 3.88zM16.5 6H11V4h5.5c2.209 0 4 1.79 4 4v8.45l2.068-1.93 1.364 1.46-4.432 4.14-4.432-4.14 1.364-1.46 2.068 1.93V8c0-1.1-.896-2-2-2z"/></svg><span class="action-count">1.2K</span></button>
+                            <button class="tweet-action like-btn"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M16.697 5.5c-1.222-.06-2.679.51-3.89 2.16l-.805 1.09-.806-1.09C9.984 6.01 8.526 5.44 7.304 5.5c-1.243.07-2.349.78-2.91 1.91-.552 1.12-.633 2.78.479 4.82 1.074 1.97 3.257 4.27 7.129 6.61 3.87-2.34 6.052-4.64 7.126-6.61 1.111-2.04 1.03-3.7.477-4.82-.561-1.13-1.666-1.84-2.908-1.91zm4.187 7.69c-1.351 2.48-4.001 5.12-8.379 7.67l-.503.3-.504-.3c-4.379-2.55-7.029-5.19-8.382-7.67-1.36-2.5-1.41-4.86-.514-6.67.887-1.79 2.647-2.91 4.601-3.01 1.651-.09 3.368.56 4.798 2.01 1.429-1.45 3.146-2.1 4.796-2.01 1.954.1 3.714 1.22 4.601 3.01.896 1.81.846 4.17-.514 6.67z"/></svg><span class="action-count">15.4K</span></button>
+                            <button class="tweet-action views-btn"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M8.75 21V3h2v18h-2zM18.75 21V8.5h2V21h-2zM13.75 21v-9h2v9h-2zM3.75 21v-4h2v4h-2z"/></svg><span class="action-count">2.1M</span></button>
+                            <button class="tweet-action share-btn"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 2.59l5.7 5.7-1.41 1.42L13 6.41V16h-2V6.41l-3.3 3.3-1.41-1.42L12 2.59zM21 15l-.02 3.51c0 1.38-1.12 2.49-2.5 2.49H5.5C4.11 21 3 19.88 3 18.5V15h2v3.5c0 .28.22.5.5.5h12.98c.28 0 .5-.22.5-.5L19 15h2z"/></svg></button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Tweet 2 -->
+                <article class="tweet">
+                    <div class="tweet-avatar">
+                        <div class="avatar-placeholder" style="background-color: #794bc4; color: white;">
+                            <span style="font-weight: 700; font-size: 14px;">S</span>
+                        </div>
+                    </div>
+                    <div class="tweet-content">
+                        <div class="tweet-header">
+                            <span class="tweet-name">Sarah Chen</span>
+                            <span class="tweet-handle">@sarahcodes</span>
+                            <span class="tweet-dot">&middot;</span>
+                            <span class="tweet-time">4h</span>
+                        </div>
+                        <div class="tweet-text">Just shipped a major refactor that reduced our bundle size by 40%. The secret? Tree shaking + dynamic imports. Sometimes the best code is the code you don't ship. 📦✨</div>
+                        <div class="tweet-actions">
+                            <button class="tweet-action reply-btn"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 2C6.486 2 2 5.589 2 10c0 2.908 1.898 5.516 5 6.934V22l5.34-4.005C17.697 17.852 22 14.32 22 10c0-4.411-4.486-8-10-8zm0 14h-.333L8 18.667V16.57l-.418-.195C4.836 15.126 4 12.658 4 10c0-3.309 3.589-6 8-6s8 2.691 8 6-3.589 6-8 6z"/></svg><span class="action-count">89</span></button>
+                            <button class="tweet-action retweet-btn"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M4.5 3.88l4.432 4.14-1.364 1.46L5.5 7.55V16c0 1.1.896 2 2 2H13v2H7.5c-2.209 0-4-1.79-4-4V7.55L1.432 9.48.068 8.02 4.5 3.88zM16.5 6H11V4h5.5c2.209 0 4 1.79 4 4v8.45l2.068-1.93 1.364 1.46-4.432 4.14-4.432-4.14 1.364-1.46 2.068 1.93V8c0-1.1-.896-2-2-2z"/></svg><span class="action-count">234</span></button>
+                            <button class="tweet-action like-btn"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M16.697 5.5c-1.222-.06-2.679.51-3.89 2.16l-.805 1.09-.806-1.09C9.984 6.01 8.526 5.44 7.304 5.5c-1.243.07-2.349.78-2.91 1.91-.552 1.12-.633 2.78.479 4.82 1.074 1.97 3.257 4.27 7.129 6.61 3.87-2.34 6.052-4.64 7.126-6.61 1.111-2.04 1.03-3.7.477-4.82-.561-1.13-1.666-1.84-2.908-1.91zm4.187 7.69c-1.351 2.48-4.001 5.12-8.379 7.67l-.503.3-.504-.3c-4.379-2.55-7.029-5.19-8.382-7.67-1.36-2.5-1.41-4.86-.514-6.67.887-1.79 2.647-2.91 4.601-3.01 1.651-.09 3.368.56 4.798 2.01 1.429-1.45 3.146-2.1 4.796-2.01 1.954.1 3.714 1.22 4.601 3.01.896 1.81.846 4.17-.514 6.67z"/></svg><span class="action-count">1,892</span></button>
+                            <button class="tweet-action views-btn"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M8.75 21V3h2v18h-2zM18.75 21V8.5h2V21h-2zM13.75 21v-9h2v9h-2zM3.75 21v-4h2v4h-2z"/></svg><span class="action-count">45.2K</span></button>
+                            <button class="tweet-action share-btn"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 2.59l5.7 5.7-1.41 1.42L13 6.41V16h-2V6.41l-3.3 3.3-1.41-1.42L12 2.59zM21 15l-.02 3.51c0 1.38-1.12 2.49-2.5 2.49H5.5C4.11 21 3 19.88 3 18.5V15h2v3.5c0 .28.22.5.5.5h12.98c.28 0 .5-.22.5-.5L19 15h2z"/></svg></button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Tweet 3 -->
+                <article class="tweet">
+                    <div class="tweet-avatar">
+                        <div class="avatar-placeholder" style="background-color: #f91880; color: white;">
+                            <span style="font-weight: 700; font-size: 14px;">N</span>
+                        </div>
+                    </div>
+                    <div class="tweet-content">
+                        <div class="tweet-header">
+                            <span class="tweet-name">NBA</span>
+                            <svg viewBox="0 0 22 22" width="18" height="18" fill="#1d9bf0" class="verified-badge"><path d="M20.396 11c-.018-.646-.215-1.275-.57-1.816-.354-.54-.852-.972-1.438-1.246.223-.607.27-1.264.14-1.897-.131-.634-.437-1.218-.882-1.687-.47-.445-1.053-.75-1.687-.882-.633-.13-1.29-.083-1.897.14-.273-.587-.704-1.086-1.245-1.44S11.647 1.62 11 1.604c-.646.017-1.273.213-1.813.568s-.969.855-1.24 1.44c-.608-.223-1.267-.272-1.902-.14-.635.13-1.22.436-1.69.882-.445.47-.749 1.055-.878 1.69-.13.633-.08 1.29.144 1.896-.587.274-1.087.705-1.443 1.245-.356.54-.555 1.17-.574 1.817.02.647.218 1.276.574 1.817.356.54.856.972 1.443 1.245-.224.607-.274 1.263-.144 1.896.13.636.433 1.221.878 1.69.47.446 1.055.752 1.69.883.635.13 1.294.083 1.902-.143.271.586.702 1.084 1.24 1.438.54.354 1.167.551 1.813.568.647-.016 1.276-.213 1.817-.567s.972-.854 1.245-1.44c.604.225 1.261.272 1.893.143.636-.131 1.22-.437 1.69-.884.445-.47.75-1.055.88-1.69.131-.634.084-1.29-.139-1.897.588-.273 1.084-.704 1.438-1.244.354-.543.552-1.171.57-1.818zM9.662 14.85l-3.429-3.428 1.293-1.302 2.072 2.072 4.4-4.794 1.347 1.246z"/></svg>
+                            <span class="tweet-handle">@NBA</span>
+                            <span class="tweet-dot">&middot;</span>
+                            <span class="tweet-time">5h</span>
+                        </div>
+                        <div class="tweet-text">What a game! 🏀🔥 Final score: Lakers 118 - Celtics 115 in overtime. LeBron with a triple-double: 32 PTS | 12 REB | 11 AST</div>
+                        <div class="tweet-image">
+                            <div class="tweet-image-placeholder">
+                                <svg viewBox="0 0 24 24" width="48" height="48" fill="#536471"><path d="M3 5.5C3 4.119 4.119 3 5.5 3h13C19.881 3 21 4.119 21 5.5v13c0 1.381-1.119 2.5-2.5 2.5h-13C4.119 21 3 19.881 3 18.5v-13zM5.5 5c-.276 0-.5.224-.5.5v9.086l3.293-3.293c.39-.39 1.024-.39 1.414 0L13 14.586l1.293-1.293c.39-.39 1.024-.39 1.414 0L19 16.586V5.5c0-.276-.224-.5-.5-.5h-13z"/></svg>
+                                <span>Lakers vs Celtics Highlights</span>
+                            </div>
+                        </div>
+                        <div class="tweet-actions">
+                            <button class="tweet-action reply-btn"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 2C6.486 2 2 5.589 2 10c0 2.908 1.898 5.516 5 6.934V22l5.34-4.005C17.697 17.852 22 14.32 22 10c0-4.411-4.486-8-10-8zm0 14h-.333L8 18.667V16.57l-.418-.195C4.836 15.126 4 12.658 4 10c0-3.309 3.589-6 8-6s8 2.691 8 6-3.589 6-8 6z"/></svg><span class="action-count">3.4K</span></button>
+                            <button class="tweet-action retweet-btn"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M4.5 3.88l4.432 4.14-1.364 1.46L5.5 7.55V16c0 1.1.896 2 2 2H13v2H7.5c-2.209 0-4-1.79-4-4V7.55L1.432 9.48.068 8.02 4.5 3.88zM16.5 6H11V4h5.5c2.209 0 4 1.79 4 4v8.45l2.068-1.93 1.364 1.46-4.432 4.14-4.432-4.14 1.364-1.46 2.068 1.93V8c0-1.1-.896-2-2-2z"/></svg><span class="action-count">8.9K</span></button>
+                            <button class="tweet-action like-btn"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M16.697 5.5c-1.222-.06-2.679.51-3.89 2.16l-.805 1.09-.806-1.09C9.984 6.01 8.526 5.44 7.304 5.5c-1.243.07-2.349.78-2.91 1.91-.552 1.12-.633 2.78.479 4.82 1.074 1.97 3.257 4.27 7.129 6.61 3.87-2.34 6.052-4.64 7.126-6.61 1.111-2.04 1.03-3.7.477-4.82-.561-1.13-1.666-1.84-2.908-1.91zm4.187 7.69c-1.351 2.48-4.001 5.12-8.379 7.67l-.503.3-.504-.3c-4.379-2.55-7.029-5.19-8.382-7.67-1.36-2.5-1.41-4.86-.514-6.67.887-1.79 2.647-2.91 4.601-3.01 1.651-.09 3.368.56 4.798 2.01 1.429-1.45 3.146-2.1 4.796-2.01 1.954.1 3.714 1.22 4.601 3.01.896 1.81.846 4.17-.514 6.67z"/></svg><span class="action-count">42.1K</span></button>
+                            <button class="tweet-action views-btn"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M8.75 21V3h2v18h-2zM18.75 21V8.5h2V21h-2zM13.75 21v-9h2v9h-2zM3.75 21v-4h2v4h-2z"/></svg><span class="action-count">5.8M</span></button>
+                            <button class="tweet-action share-btn"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 2.59l5.7 5.7-1.41 1.42L13 6.41V16h-2V6.41l-3.3 3.3-1.41-1.42L12 2.59zM21 15l-.02 3.51c0 1.38-1.12 2.49-2.5 2.49H5.5C4.11 21 3 19.88 3 18.5V15h2v3.5c0 .28.22.5.5.5h12.98c.28 0 .5-.22.5-.5L19 15h2z"/></svg></button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Tweet 4 -->
+                <article class="tweet">
+                    <div class="tweet-avatar">
+                        <div class="avatar-placeholder" style="background-color: #ff6f00; color: white;">
+                            <span style="font-weight: 700; font-size: 14px;">J</span>
+                        </div>
+                    </div>
+                    <div class="tweet-content">
+                        <div class="tweet-header">
+                            <span class="tweet-name">Jake Williams</span>
+                            <span class="tweet-handle">@jakewilliams_dev</span>
+                            <span class="tweet-dot">&middot;</span>
+                            <span class="tweet-time">6h</span>
+                        </div>
+                        <div class="tweet-text">Hot take: CSS is actually a really well-designed language. The problem is that most developers don't take the time to learn it properly. Flexbox and Grid changed everything.</div>
+                        <div class="tweet-actions">
+                            <button class="tweet-action reply-btn"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 2C6.486 2 2 5.589 2 10c0 2.908 1.898 5.516 5 6.934V22l5.34-4.005C17.697 17.852 22 14.32 22 10c0-4.411-4.486-8-10-8zm0 14h-.333L8 18.667V16.57l-.418-.195C4.836 15.126 4 12.658 4 10c0-3.309 3.589-6 8-6s8 2.691 8 6-3.589 6-8 6z"/></svg><span class="action-count">156</span></button>
+                            <button class="tweet-action retweet-btn"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M4.5 3.88l4.432 4.14-1.364 1.46L5.5 7.55V16c0 1.1.896 2 2 2H13v2H7.5c-2.209 0-4-1.79-4-4V7.55L1.432 9.48.068 8.02 4.5 3.88zM16.5 6H11V4h5.5c2.209 0 4 1.79 4 4v8.45l2.068-1.93 1.364 1.46-4.432 4.14-4.432-4.14 1.364-1.46 2.068 1.93V8c0-1.1-.896-2-2-2z"/></svg><span class="action-count">412</span></button>
+                            <button class="tweet-action like-btn"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M16.697 5.5c-1.222-.06-2.679.51-3.89 2.16l-.805 1.09-.806-1.09C9.984 6.01 8.526 5.44 7.304 5.5c-1.243.07-2.349.78-2.91 1.91-.552 1.12-.633 2.78.479 4.82 1.074 1.97 3.257 4.27 7.129 6.61 3.87-2.34 6.052-4.64 7.126-6.61 1.111-2.04 1.03-3.7.477-4.82-.561-1.13-1.666-1.84-2.908-1.91zm4.187 7.69c-1.351 2.48-4.001 5.12-8.379 7.67l-.503.3-.504-.3c-4.379-2.55-7.029-5.19-8.382-7.67-1.36-2.5-1.41-4.86-.514-6.67.887-1.79 2.647-2.91 4.601-3.01 1.651-.09 3.368.56 4.798 2.01 1.429-1.45 3.146-2.1 4.796-2.01 1.954.1 3.714 1.22 4.601 3.01.896 1.81.846 4.17-.514 6.67z"/></svg><span class="action-count">2,891</span></button>
+                            <button class="tweet-action views-btn"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M8.75 21V3h2v18h-2zM18.75 21V8.5h2V21h-2zM13.75 21v-9h2v9h-2zM3.75 21v-4h2v4h-2z"/></svg><span class="action-count">89.3K</span></button>
+                            <button class="tweet-action share-btn"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 2.59l5.7 5.7-1.41 1.42L13 6.41V16h-2V6.41l-3.3 3.3-1.41-1.42L12 2.59zM21 15l-.02 3.51c0 1.38-1.12 2.49-2.5 2.49H5.5C4.11 21 3 19.88 3 18.5V15h2v3.5c0 .28.22.5.5.5h12.98c.28 0 .5-.22.5-.5L19 15h2z"/></svg></button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Tweet 5 -->
+                <article class="tweet">
+                    <div class="tweet-avatar">
+                        <div class="avatar-placeholder" style="background-color: #00ba7c; color: white;">
+                            <span style="font-weight: 700; font-size: 14px;">T</span>
+                        </div>
+                    </div>
+                    <div class="tweet-content">
+                        <div class="tweet-header">
+                            <span class="tweet-name">TechCrunch</span>
+                            <svg viewBox="0 0 22 22" width="18" height="18" fill="#1d9bf0" class="verified-badge"><path d="M20.396 11c-.018-.646-.215-1.275-.57-1.816-.354-.54-.852-.972-1.438-1.246.223-.607.27-1.264.14-1.897-.131-.634-.437-1.218-.882-1.687-.47-.445-1.053-.75-1.687-.882-.633-.13-1.29-.083-1.897.14-.273-.587-.704-1.086-1.245-1.44S11.647 1.62 11 1.604c-.646.017-1.273.213-1.813.568s-.969.855-1.24 1.44c-.608-.223-1.267-.272-1.902-.14-.635.13-1.22.436-1.69.882-.445.47-.749 1.055-.878 1.69-.13.633-.08 1.29.144 1.896-.587.274-1.087.705-1.443 1.245-.356.54-.555 1.17-.574 1.817.02.647.218 1.276.574 1.817.356.54.856.972 1.443 1.245-.224.607-.274 1.263-.144 1.896.13.636.433 1.221.878 1.69.47.446 1.055.752 1.69.883.635.13 1.294.083 1.902-.143.271.586.702 1.084 1.24 1.438.54.354 1.167.551 1.813.568.647-.016 1.276-.213 1.817-.567s.972-.854 1.245-1.44c.604.225 1.261.272 1.893.143.636-.131 1.22-.437 1.69-.884.445-.47.75-1.055.88-1.69.131-.634.084-1.29-.139-1.897.588-.273 1.084-.704 1.438-1.244.354-.543.552-1.171.57-1.818zM9.662 14.85l-3.429-3.428 1.293-1.302 2.072 2.072 4.4-4.794 1.347 1.246z"/></svg>
+                            <span class="tweet-handle">@TechCrunch</span>
+                            <span class="tweet-dot">&middot;</span>
+                            <span class="tweet-time">8h</span>
+                        </div>
+                        <div class="tweet-text">BREAKING: OpenAI announces GPT-5 with multimodal reasoning capabilities. The model can process video, audio, and text simultaneously with near-human understanding.</div>
+                        <div class="tweet-actions">
+                            <button class="tweet-action reply-btn"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 2C6.486 2 2 5.589 2 10c0 2.908 1.898 5.516 5 6.934V22l5.34-4.005C17.697 17.852 22 14.32 22 10c0-4.411-4.486-8-10-8zm0 14h-.333L8 18.667V16.57l-.418-.195C4.836 15.126 4 12.658 4 10c0-3.309 3.589-6 8-6s8 2.691 8 6-3.589 6-8 6z"/></svg><span class="action-count">1.2K</span></button>
+                            <button class="tweet-action retweet-btn"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M4.5 3.88l4.432 4.14-1.364 1.46L5.5 7.55V16c0 1.1.896 2 2 2H13v2H7.5c-2.209 0-4-1.79-4-4V7.55L1.432 9.48.068 8.02 4.5 3.88zM16.5 6H11V4h5.5c2.209 0 4 1.79 4 4v8.45l2.068-1.93 1.364 1.46-4.432 4.14-4.432-4.14 1.364-1.46 2.068 1.93V8c0-1.1-.896-2-2-2z"/></svg><span class="action-count">5.6K</span></button>
+                            <button class="tweet-action like-btn"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M16.697 5.5c-1.222-.06-2.679.51-3.89 2.16l-.805 1.09-.806-1.09C9.984 6.01 8.526 5.44 7.304 5.5c-1.243.07-2.349.78-2.91 1.91-.552 1.12-.633 2.78.479 4.82 1.074 1.97 3.257 4.27 7.129 6.61 3.87-2.34 6.052-4.64 7.126-6.61 1.111-2.04 1.03-3.7.477-4.82-.561-1.13-1.666-1.84-2.908-1.91zm4.187 7.69c-1.351 2.48-4.001 5.12-8.379 7.67l-.503.3-.504-.3c-4.379-2.55-7.029-5.19-8.382-7.67-1.36-2.5-1.41-4.86-.514-6.67.887-1.79 2.647-2.91 4.601-3.01 1.651-.09 3.368.56 4.798 2.01 1.429-1.45 3.146-2.1 4.796-2.01 1.954.1 3.714 1.22 4.601 3.01.896 1.81.846 4.17-.514 6.67z"/></svg><span class="action-count">28.7K</span></button>
+                            <button class="tweet-action views-btn"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M8.75 21V3h2v18h-2zM18.75 21V8.5h2V21h-2zM13.75 21v-9h2v9h-2zM3.75 21v-4h2v4h-2z"/></svg><span class="action-count">3.2M</span></button>
+                            <button class="tweet-action share-btn"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 2.59l5.7 5.7-1.41 1.42L13 6.41V16h-2V6.41l-3.3 3.3-1.41-1.42L12 2.59zM21 15l-.02 3.51c0 1.38-1.12 2.49-2.5 2.49H5.5C4.11 21 3 19.88 3 18.5V15h2v3.5c0 .28.22.5.5.5h12.98c.28 0 .5-.22.5-.5L19 15h2z"/></svg></button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Tweet 6 -->
+                <article class="tweet">
+                    <div class="tweet-avatar">
+                        <div class="avatar-placeholder" style="background-color: #e0245e; color: white;">
+                            <span style="font-weight: 700; font-size: 14px;">M</span>
+                        </div>
+                    </div>
+                    <div class="tweet-content">
+                        <div class="tweet-header">
+                            <span class="tweet-name">Maria Garcia</span>
+                            <span class="tweet-handle">@mariadesigns</span>
+                            <span class="tweet-dot">&middot;</span>
+                            <span class="tweet-time">10h</span>
+                        </div>
+                        <div class="tweet-text">Designers who code vs designers who don't is a false dichotomy. The real question is: does your team communicate well enough that it doesn't matter? Good collaboration > individual skill overlap.</div>
+                        <div class="tweet-actions">
+                            <button class="tweet-action reply-btn"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 2C6.486 2 2 5.589 2 10c0 2.908 1.898 5.516 5 6.934V22l5.34-4.005C17.697 17.852 22 14.32 22 10c0-4.411-4.486-8-10-8zm0 14h-.333L8 18.667V16.57l-.418-.195C4.836 15.126 4 12.658 4 10c0-3.309 3.589-6 8-6s8 2.691 8 6-3.589 6-8 6z"/></svg><span class="action-count">78</span></button>
+                            <button class="tweet-action retweet-btn"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M4.5 3.88l4.432 4.14-1.364 1.46L5.5 7.55V16c0 1.1.896 2 2 2H13v2H7.5c-2.209 0-4-1.79-4-4V7.55L1.432 9.48.068 8.02 4.5 3.88zM16.5 6H11V4h5.5c2.209 0 4 1.79 4 4v8.45l2.068-1.93 1.364 1.46-4.432 4.14-4.432-4.14 1.364-1.46 2.068 1.93V8c0-1.1-.896-2-2-2z"/></svg><span class="action-count">189</span></button>
+                            <button class="tweet-action like-btn"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M16.697 5.5c-1.222-.06-2.679.51-3.89 2.16l-.805 1.09-.806-1.09C9.984 6.01 8.526 5.44 7.304 5.5c-1.243.07-2.349.78-2.91 1.91-.552 1.12-.633 2.78.479 4.82 1.074 1.97 3.257 4.27 7.129 6.61 3.87-2.34 6.052-4.64 7.126-6.61 1.111-2.04 1.03-3.7.477-4.82-.561-1.13-1.666-1.84-2.908-1.91zm4.187 7.69c-1.351 2.48-4.001 5.12-8.379 7.67l-.503.3-.504-.3c-4.379-2.55-7.029-5.19-8.382-7.67-1.36-2.5-1.41-4.86-.514-6.67.887-1.79 2.647-2.91 4.601-3.01 1.651-.09 3.368.56 4.798 2.01 1.429-1.45 3.146-2.1 4.796-2.01 1.954.1 3.714 1.22 4.601 3.01.896 1.81.846 4.17-.514 6.67z"/></svg><span class="action-count">1,456</span></button>
+                            <button class="tweet-action views-btn"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M8.75 21V3h2v18h-2zM18.75 21V8.5h2V21h-2zM13.75 21v-9h2v9h-2zM3.75 21v-4h2v4h-2z"/></svg><span class="action-count">34.5K</span></button>
+                            <button class="tweet-action share-btn"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 2.59l5.7 5.7-1.41 1.42L13 6.41V16h-2V6.41l-3.3 3.3-1.41-1.42L12 2.59zM21 15l-.02 3.51c0 1.38-1.12 2.49-2.5 2.49H5.5C4.11 21 3 19.88 3 18.5V15h2v3.5c0 .28.22.5.5.5h12.98c.28 0 .5-.22.5-.5L19 15h2z"/></svg></button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Tweet 7 -->
+                <article class="tweet">
+                    <div class="tweet-avatar">
+                        <div class="avatar-placeholder" style="background-color: #1da1f2; color: white;">
+                            <span style="font-weight: 700; font-size: 14px;">A</span>
+                        </div>
+                    </div>
+                    <div class="tweet-content">
+                        <div class="tweet-header">
+                            <span class="tweet-name">Alex Thompson</span>
+                            <span class="tweet-handle">@alexthompson</span>
+                            <span class="tweet-dot">&middot;</span>
+                            <span class="tweet-time">12h</span>
+                        </div>
+                        <div class="tweet-text">Just completed my 365-day coding streak! 🎉 Here's what I learned: consistency beats intensity, small daily progress compounds, and the best time to start is always now.</div>
+                        <div class="tweet-actions">
+                            <button class="tweet-action reply-btn"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 2C6.486 2 2 5.589 2 10c0 2.908 1.898 5.516 5 6.934V22l5.34-4.005C17.697 17.852 22 14.32 22 10c0-4.411-4.486-8-10-8zm0 14h-.333L8 18.667V16.57l-.418-.195C4.836 15.126 4 12.658 4 10c0-3.309 3.589-6 8-6s8 2.691 8 6-3.589 6-8 6z"/></svg><span class="action-count">234</span></button>
+                            <button class="tweet-action retweet-btn"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M4.5 3.88l4.432 4.14-1.364 1.46L5.5 7.55V16c0 1.1.896 2 2 2H13v2H7.5c-2.209 0-4-1.79-4-4V7.55L1.432 9.48.068 8.02 4.5 3.88zM16.5 6H11V4h5.5c2.209 0 4 1.79 4 4v8.45l2.068-1.93 1.364 1.46-4.432 4.14-4.432-4.14 1.364-1.46 2.068 1.93V8c0-1.1-.896-2-2-2z"/></svg><span class="action-count">567</span></button>
+                            <button class="tweet-action like-btn"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M16.697 5.5c-1.222-.06-2.679.51-3.89 2.16l-.805 1.09-.806-1.09C9.984 6.01 8.526 5.44 7.304 5.5c-1.243.07-2.349.78-2.91 1.91-.552 1.12-.633 2.78.479 4.82 1.074 1.97 3.257 4.27 7.129 6.61 3.87-2.34 6.052-4.64 7.126-6.61 1.111-2.04 1.03-3.7.477-4.82-.561-1.13-1.666-1.84-2.908-1.91zm4.187 7.69c-1.351 2.48-4.001 5.12-8.379 7.67l-.503.3-.504-.3c-4.379-2.55-7.029-5.19-8.382-7.67-1.36-2.5-1.41-4.86-.514-6.67.887-1.79 2.647-2.91 4.601-3.01 1.651-.09 3.368.56 4.798 2.01 1.429-1.45 3.146-2.1 4.796-2.01 1.954.1 3.714 1.22 4.601 3.01.896 1.81.846 4.17-.514 6.67z"/></svg><span class="action-count">4,521</span></button>
+                            <button class="tweet-action views-btn"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M8.75 21V3h2v18h-2zM18.75 21V8.5h2V21h-2zM13.75 21v-9h2v9h-2zM3.75 21v-4h2v4h-2z"/></svg><span class="action-count">112K</span></button>
+                            <button class="tweet-action share-btn"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 2.59l5.7 5.7-1.41 1.42L13 6.41V16h-2V6.41l-3.3 3.3-1.41-1.42L12 2.59zM21 15l-.02 3.51c0 1.38-1.12 2.49-2.5 2.49H5.5C4.11 21 3 19.88 3 18.5V15h2v3.5c0 .28.22.5.5.5h12.98c.28 0 .5-.22.5-.5L19 15h2z"/></svg></button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Tweet 8 -->
+                <article class="tweet">
+                    <div class="tweet-avatar">
+                        <div class="avatar-placeholder" style="background-color: #7856ff; color: white;">
+                            <span style="font-weight: 700; font-size: 14px;">R</span>
+                        </div>
+                    </div>
+                    <div class="tweet-content">
+                        <div class="tweet-header">
+                            <span class="tweet-name">React</span>
+                            <svg viewBox="0 0 22 22" width="18" height="18" fill="#1d9bf0" class="verified-badge"><path d="M20.396 11c-.018-.646-.215-1.275-.57-1.816-.354-.54-.852-.972-1.438-1.246.223-.607.27-1.264.14-1.897-.131-.634-.437-1.218-.882-1.687-.47-.445-1.053-.75-1.687-.882-.633-.13-1.29-.083-1.897.14-.273-.587-.704-1.086-1.245-1.44S11.647 1.62 11 1.604c-.646.017-1.273.213-1.813.568s-.969.855-1.24 1.44c-.608-.223-1.267-.272-1.902-.14-.635.13-1.22.436-1.69.882-.445.47-.749 1.055-.878 1.69-.13.633-.08 1.29.144 1.896-.587.274-1.087.705-1.443 1.245-.356.54-.555 1.17-.574 1.817.02.647.218 1.276.574 1.817.356.54.856.972 1.443 1.245-.224.607-.274 1.263-.144 1.896.13.636.433 1.221.878 1.69.47.446 1.055.752 1.69.883.635.13 1.294.083 1.902-.143.271.586.702 1.084 1.24 1.438.54.354 1.167.551 1.813.568.647-.016 1.276-.213 1.817-.567s.972-.854 1.245-1.44c.604.225 1.261.272 1.893.143.636-.131 1.22-.437 1.69-.884.445-.47.75-1.055.88-1.69.131-.634.084-1.29-.139-1.897.588-.273 1.084-.704 1.438-1.244.354-.543.552-1.171.57-1.818zM9.662 14.85l-3.429-3.428 1.293-1.302 2.072 2.072 4.4-4.794 1.347 1.246z"/></svg>
+                            <span class="tweet-handle">@reactjs</span>
+                            <span class="tweet-dot">&middot;</span>
+                            <span class="tweet-time">14h</span>
+                        </div>
+                        <div class="tweet-text">React 20 is here! Server Components are now stable, and we've introduced a new compiler that makes your apps 2x faster out of the box. Check out the blog post for migration guides.</div>
+                        <div class="tweet-image">
+                            <div class="tweet-image-placeholder" style="background-color: #282c34;">
+                                <svg viewBox="0 0 24 24" width="48" height="48" fill="#61dafb"><path d="M12 10.11c1.03 0 1.87.84 1.87 1.89 0 1-.84 1.85-1.87 1.85S10.13 13 10.13 12c0-1.05.84-1.89 1.87-1.89M7.37 20c.63.38 2.01-.2 3.6-1.7-.52-.59-1.03-1.23-1.51-1.9-.82-.08-1.63-.2-2.4-.36-.51 2.14-.32 3.61.31 3.96m.71-5.74l-.29-.51c-.11.29-.22.58-.29.86.27.06.57.11.88.16l-.3-.51m6.54-.76l.81-1.5-.81-1.5c-.3-.53-.62-1-.91-1.47C13.17 9 12.6 9 12 9c-.6 0-1.17 0-1.71.03-.29.47-.61.94-.91 1.47L8.57 12l.81 1.5c.3.53.62 1 .91 1.47.54.03 1.11.03 1.71.03.6 0 1.17 0 1.71-.03.29-.47.61-.94.91-1.47M12 6.78c-.19.22-.39.45-.59.72h1.18c-.2-.27-.4-.5-.59-.72m0 10.44c.19-.22.39-.45.59-.72h-1.18c.2.27.4.5.59.72M16.62 4c-.62-.38-2 .2-3.59 1.7.52.59 1.03 1.23 1.51 1.9.82.08 1.63.2 2.4.36.51-2.14.32-3.61-.32-3.96m-.7 5.74l.29.51c.11-.29.22-.58.29-.86-.27-.06-.57-.11-.88-.16l.3.51m1.45-7.05c1.47.84 1.63 3.05 1.01 5.63 2.54.75 4.37 1.99 4.37 3.68 0 1.69-1.83 2.93-4.37 3.68.62 2.58.46 4.79-1.01 5.63-1.46.84-3.45-.12-5.37-1.95-1.92 1.83-3.91 2.79-5.38 1.95-1.46-.84-1.62-3.05-1-5.63-2.54-.75-4.37-1.99-4.37-3.68 0-1.69 1.83-2.93 4.37-3.68-.62-2.58-.46-4.79 1-5.63 1.47-.84 3.46.12 5.38 1.95 1.92-1.83 3.91-2.79 5.37-1.95M17.08 12c.34.75.64 1.5.89 2.26 2.1-.63 3.28-1.53 3.28-2.26 0-.73-1.18-1.63-3.28-2.26-.25.76-.55 1.51-.89 2.26M6.92 12c-.34-.75-.64-1.5-.89-2.26-2.1.63-3.28 1.53-3.28 2.26 0 .73 1.18 1.63 3.28 2.26.25-.76.55-1.51.89-2.26m9 2.26l-.3.51c.31-.05.61-.1.88-.16-.07-.28-.18-.57-.29-.86l-.29.51m-2.89 4.04c1.59 1.5 2.97 2.08 3.59 1.7.64-.35.83-1.82.32-3.96-.77.16-1.58.28-2.4.36-.48.67-.99 1.31-1.51 1.9M8.08 9.74l.3-.51c-.31.05-.61.1-.88.16.07.28.18.57.29.86l.29-.51m2.89-4.04C9.38 4.2 8 3.62 7.37 4c-.63.35-.82 1.82-.31 3.96.77-.16 1.58-.28 2.4-.36.48-.67.99-1.31 1.51-1.9z"/></svg>
+                            </div>
+                        </div>
+                        <div class="tweet-actions">
+                            <button class="tweet-action reply-btn"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 2C6.486 2 2 5.589 2 10c0 2.908 1.898 5.516 5 6.934V22l5.34-4.005C17.697 17.852 22 14.32 22 10c0-4.411-4.486-8-10-8zm0 14h-.333L8 18.667V16.57l-.418-.195C4.836 15.126 4 12.658 4 10c0-3.309 3.589-6 8-6s8 2.691 8 6-3.589 6-8 6z"/></svg><span class="action-count">2.8K</span></button>
+                            <button class="tweet-action retweet-btn"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M4.5 3.88l4.432 4.14-1.364 1.46L5.5 7.55V16c0 1.1.896 2 2 2H13v2H7.5c-2.209 0-4-1.79-4-4V7.55L1.432 9.48.068 8.02 4.5 3.88zM16.5 6H11V4h5.5c2.209 0 4 1.79 4 4v8.45l2.068-1.93 1.364 1.46-4.432 4.14-4.432-4.14 1.364-1.46 2.068 1.93V8c0-1.1-.896-2-2-2z"/></svg><span class="action-count">7.3K</span></button>
+                            <button class="tweet-action like-btn"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M16.697 5.5c-1.222-.06-2.679.51-3.89 2.16l-.805 1.09-.806-1.09C9.984 6.01 8.526 5.44 7.304 5.5c-1.243.07-2.349.78-2.91 1.91-.552 1.12-.633 2.78.479 4.82 1.074 1.97 3.257 4.27 7.129 6.61 3.87-2.34 6.052-4.64 7.126-6.61 1.111-2.04 1.03-3.7.477-4.82-.561-1.13-1.666-1.84-2.908-1.91zm4.187 7.69c-1.351 2.48-4.001 5.12-8.379 7.67l-.503.3-.504-.3c-4.379-2.55-7.029-5.19-8.382-7.67-1.36-2.5-1.41-4.86-.514-6.67.887-1.79 2.647-2.91 4.601-3.01 1.651-.09 3.368.56 4.798 2.01 1.429-1.45 3.146-2.1 4.796-2.01 1.954.1 3.714 1.22 4.601 3.01.896 1.81.846 4.17-.514 6.67z"/></svg><span class="action-count">35.2K</span></button>
+                            <button class="tweet-action views-btn"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M8.75 21V3h2v18h-2zM18.75 21V8.5h2V21h-2zM13.75 21v-9h2v9h-2zM3.75 21v-4h2v4h-2z"/></svg><span class="action-count">4.1M</span></button>
+                            <button class="tweet-action share-btn"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 2.59l5.7 5.7-1.41 1.42L13 6.41V16h-2V6.41l-3.3 3.3-1.41-1.42L12 2.59zM21 15l-.02 3.51c0 1.38-1.12 2.49-2.5 2.49H5.5C4.11 21 3 19.88 3 18.5V15h2v3.5c0 .28.22.5.5.5h12.98c.28 0 .5-.22.5-.5L19 15h2z"/></svg></button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </main>
+
+        <!-- ===== RIGHT SIDEBAR ===== -->
+        <aside class="right-sidebar">
+            <!-- Search -->
+            <div class="search-container">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="#536471" class="search-icon"><path d="M10.25 3.75c-3.59 0-6.5 2.91-6.5 6.5s2.91 6.5 6.5 6.5c1.795 0 3.419-.726 4.596-1.904 1.178-1.177 1.904-2.801 1.904-4.596 0-3.59-2.91-6.5-6.5-6.5zm-8.5 6.5c0-4.694 3.806-8.5 8.5-8.5s8.5 3.806 8.5 8.5c0 1.986-.682 3.815-1.824 5.262l4.781 4.781-1.414 1.414-4.781-4.781c-1.447 1.142-3.276 1.824-5.262 1.824-4.694 0-8.5-3.806-8.5-8.5z"/></svg>
+                <input type="text" class="search-input" placeholder="Search">
+            </div>
+
+            <!-- What's happening -->
+            <div class="trends-section">
+                <h3 class="section-title">What's happening</h3>
+
+                <div class="trend-item">
+                    <span class="trend-category">Technology &middot; Trending</span>
+                    <span class="trend-name">#AI</span>
+                    <span class="trend-posts">125K posts</span>
+                </div>
+                <div class="trend-item">
+                    <span class="trend-category">Sports &middot; Trending</span>
+                    <span class="trend-name">Lakers</span>
+                    <span class="trend-posts">89.2K posts</span>
+                </div>
+                <div class="trend-item">
+                    <span class="trend-category">Programming &middot; Trending</span>
+                    <span class="trend-name">#JavaScript</span>
+                    <span class="trend-posts">45.1K posts</span>
+                </div>
+                <div class="trend-item">
+                    <span class="trend-category">Business &middot; Trending</span>
+                    <span class="trend-name">Tesla</span>
+                    <span class="trend-posts">67.8K posts</span>
+                </div>
+                <div class="trend-item">
+                    <span class="trend-category">Entertainment &middot; Trending</span>
+                    <span class="trend-name">#Oscars2026</span>
+                    <span class="trend-posts">234K posts</span>
+                </div>
+
+                <a href="#" class="show-more">Show more</a>
+            </div>
+
+            <!-- Who to follow -->
+            <div class="follow-section">
+                <h3 class="section-title">Who to follow</h3>
+
+                <div class="follow-item">
+                    <div class="follow-avatar">
+                        <div class="avatar-placeholder small" style="background-color: #ff4500; color: white;">
+                            <span style="font-weight: 700; font-size: 11px;">V</span>
+                        </div>
+                    </div>
+                    <div class="follow-info">
+                        <span class="follow-name">Vercel</span>
+                        <span class="follow-handle">@vercel</span>
+                    </div>
+                    <button class="follow-btn">Follow</button>
+                </div>
+
+                <div class="follow-item">
+                    <div class="follow-avatar">
+                        <div class="avatar-placeholder small" style="background-color: #0a66c2; color: white;">
+                            <span style="font-weight: 700; font-size: 11px;">D</span>
+                        </div>
+                    </div>
+                    <div class="follow-info">
+                        <span class="follow-name">Dan Abramov</span>
+                        <span class="follow-handle">@dan_abramov</span>
+                    </div>
+                    <button class="follow-btn">Follow</button>
+                </div>
+
+                <div class="follow-item">
+                    <div class="follow-avatar">
+                        <div class="avatar-placeholder small" style="background-color: #1db954; color: white;">
+                            <span style="font-weight: 700; font-size: 11px;">S</span>
+                        </div>
+                    </div>
+                    <div class="follow-info">
+                        <span class="follow-name">Spotify Eng</span>
+                        <span class="follow-handle">@SpotifyEng</span>
+                    </div>
+                    <button class="follow-btn">Follow</button>
+                </div>
+
+                <a href="#" class="show-more">Show more</a>
+            </div>
+
+            <!-- Footer -->
+            <div class="right-footer">
+                <a href="#">Terms of Service</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Cookie Policy</a>
+                <a href="#">Accessibility</a>
+                <a href="#">Ads info</a>
+                <a href="#">More</a>
+                <span>&copy; 2026 X Corp.</span>
+            </div>
+        </aside>
+    </div>
+
+    <!-- ===== TWEET MODAL ===== -->
+    <div class="modal-overlay" id="tweetModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button class="modal-close-btn" id="modalCloseBtn">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M10.59 12L4.54 5.96l1.42-1.42L12 10.59l6.04-6.05 1.42 1.42L13.41 12l6.05 6.04-1.42 1.42L12 13.41l-6.04 6.05-1.42-1.42L10.59 12z"/></svg>
+                </button>
+            </div>
+            <div class="modal-body">
+                <div class="compose-avatar">
+                    <div class="avatar-placeholder">
+                        <svg viewBox="0 0 24 24" width="20" height="20" fill="#536471"><path d="M5.651 19h12.698c-.337-1.8-1.023-3.21-1.945-4.19C15.318 13.65 13.838 13 12 13s-3.317.65-4.404 1.81c-.922.98-1.608 2.39-1.945 4.19zm.486-5.56C7.627 11.85 9.648 11 12 11s4.373.85 5.863 2.44c1.477 1.58 2.366 3.8 2.632 6.46l.11 1.1H3.395l.11-1.1c.266-2.66 1.155-4.88 2.632-6.46zM12 4c-1.105 0-2 .9-2 2s.895 2 2 2 2-.9 2-2-.895-2-2-2zM8 6c0-2.21 1.791-4 4-4s4 1.79 4 4-1.791 4-4 4-4-1.79-4-4z"/></svg>
+                    </div>
+                </div>
+                <div class="modal-compose">
+                    <textarea class="modal-textarea" id="modalTweetInput" placeholder="What is happening?!" rows="4"></textarea>
+                    <div class="modal-compose-footer">
+                        <div class="compose-icons">
+                            <button class="compose-icon-btn" title="Media"><svg viewBox="0 0 24 24" width="20" height="20" fill="#1d9bf0"><path d="M3 5.5C3 4.119 4.119 3 5.5 3h13C19.881 3 21 4.119 21 5.5v13c0 1.381-1.119 2.5-2.5 2.5h-13C4.119 21 3 19.881 3 18.5v-13zM5.5 5c-.276 0-.5.224-.5.5v9.086l3.293-3.293c.39-.39 1.024-.39 1.414 0L13 14.586l1.293-1.293c.39-.39 1.024-.39 1.414 0L19 16.586V5.5c0-.276-.224-.5-.5-.5h-13z"/></svg></button>
+                            <button class="compose-icon-btn" title="GIF"><svg viewBox="0 0 24 24" width="20" height="20" fill="#1d9bf0"><path d="M3 5.5C3 4.119 4.12 3 5.5 3h13C19.88 3 21 4.119 21 5.5v13c0 1.381-1.12 2.5-2.5 2.5h-13C4.12 21 3 19.881 3 18.5v-13zM5.5 5c-.28 0-.5.224-.5.5v13c0 .276.22.5.5.5h13c.28 0 .5-.224.5-.5v-13c0-.276-.22-.5-.5-.5h-13z"/></svg></button>
+                            <button class="compose-icon-btn" title="Emoji"><svg viewBox="0 0 24 24" width="20" height="20" fill="#1d9bf0"><path d="M8 9.5C8 8.119 8.672 7 9.5 7S11 8.119 11 9.5 10.328 12 9.5 12 8 10.881 8 9.5zm6.5 2.5c.828 0 1.5-1.119 1.5-2.5S15.328 7 14.5 7 13 8.119 13 9.5s.672 2.5 1.5 2.5zM12 16c-2.224 0-3.021-2.227-3.051-2.316l-1.897.633c.05.15 1.271 3.684 4.949 3.684s4.898-3.533 4.949-3.684l-1.896-.638c-.033.095-.83 2.322-3.054 2.322zm10.25-4.001c0 5.66-4.59 10.25-10.25 10.25S1.75 17.66 1.75 12 6.34 1.75 12 1.75 22.25 6.34 22.25 12zM20.25 12c0-4.558-3.693-8.25-8.25-8.25S3.75 7.442 3.75 12s3.693 8.25 8.25 8.25 8.25-3.692 8.25-8.25z"/></svg></button>
+                        </div>
+                        <div class="modal-right">
+                            <div class="char-counter" id="charCounter">
+                                <svg class="char-counter-svg" viewBox="0 0 20 20" width="24" height="24">
+                                    <circle cx="10" cy="10" r="9" fill="none" stroke="#eff3f4" stroke-width="2"/>
+                                    <circle cx="10" cy="10" r="9" fill="none" stroke="#1d9bf0" stroke-width="2" stroke-dasharray="56.549" stroke-dashoffset="56.549" id="charCircle" transform="rotate(-90 10 10)"/>
+                                </svg>
+                            </div>
+                            <button class="compose-post-btn" id="modalPostBtn" disabled>Post</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== MOBILE BOTTOM NAV ===== -->
+    <nav class="mobile-bottom-nav">
+        <a href="index.html" class="mobile-nav-item active">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M21.591 7.146L12.52 1.157c-.316-.21-.724-.21-1.04 0l-9.071 5.99c-.26.173-.409.456-.409.757v13.183c0 .502.418.913.929.913h6.638c.511 0 .929-.41.929-.913v-7.075h3.008v7.075c0 .502.418.913.929.913h6.638c.511 0 .929-.41.929-.913V7.904c0-.301-.158-.584-.409-.758z"/></svg>
+        </a>
+        <a href="#" class="mobile-nav-item">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M10.25 3.75c-3.59 0-6.5 2.91-6.5 6.5s2.91 6.5 6.5 6.5c1.795 0 3.419-.726 4.596-1.904 1.178-1.177 1.904-2.801 1.904-4.596 0-3.59-2.91-6.5-6.5-6.5zm-8.5 6.5c0-4.694 3.806-8.5 8.5-8.5s8.5 3.806 8.5 8.5c0 1.986-.682 3.815-1.824 5.262l4.781 4.781-1.414 1.414-4.781-4.781c-1.447 1.142-3.276 1.824-5.262 1.824-4.694 0-8.5-3.806-8.5-8.5z"/></svg>
+        </a>
+        <a href="#" class="mobile-nav-item">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M19.993 9.042C19.48 5.017 16.054 2 11.996 2 7.47 2 3.69 5.78 3.69 10.307c0 1.758.546 3.423 1.588 4.855l-.556 3.86 3.835-.58c1.407.98 3.05 1.5 4.768 1.5.275 0 .554-.014.832-.042 4.024-.488 7.042-3.914 7.042-7.938 0-.275-.014-.55-.042-.82z"/></svg>
+        </a>
+        <a href="#" class="mobile-nav-item">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M1.998 5.5c0-1.381 1.119-2.5 2.5-2.5h15c1.381 0 2.5 1.119 2.5 2.5v13c0 1.381-1.119 2.5-2.5 2.5h-15c-1.381 0-2.5-1.119-2.5-2.5v-13zm2.5-.5c-.276 0-.5.224-.5.5v2.764l8 3.638 8-3.636V5.5c0-.276-.224-.5-.5-.5h-15zm15.5 5.463l-8 3.636-8-3.638V18.5c0 .276.224.5.5.5h15c.276 0 .5-.224.5-.5v-8.037z"/></svg>
+        </a>
+    </nav>
+
+    <!-- Mobile FAB (Floating Action Button) -->
+    <button class="mobile-fab" id="mobileFab">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="white"><path d="M23 3c-6.62-.1-10.38 2.421-13.05 6.03C7.29 12.61 6 17.331 6 22h2c0-1.007.07-2.012.19-3H12c4.1 0 7.48-3.082 7.94-7.054C22.79 10.147 23.17 6.359 23 3zm-7 8h-1.5v2H16c-.63 2.06-2.35 3.57-4.48 3.93-.28-1.467-.49-2.633-.49-2.633S11 14 11 13s-1-2.5-1-2.5L14 7l2-1 1-1c-.25 2.5-1 5-1 5z"/></svg>
+    </button>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
